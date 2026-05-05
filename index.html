@@ -3,11 +3,256 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>莫古莫古咖啡廳</title>
+  <title>莫古莫古咖啡廳｜點餐系統</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: linear-gradient(135deg, #fff1f7, #eee6ff);
+      color: #4b3754;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 18px;
+    }
+
+    .hero {
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 32px;
+      padding: 34px 24px;
+      text-align: center;
+      box-shadow: 0 14px 36px rgba(126, 88, 150, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #f8d7ec;
+      color: #9a4f8d;
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 8px 0 10px;
+      font-size: 34px;
+      color: #9b63c7;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      line-height: 1.8;
+      color: #7b6386;
+      font-size: 16px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #f58cc6, #9b6ee8);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 8px 18px rgba(150, 90, 190, 0.24);
+    }
+
+    .notice {
+      margin-top: 16px;
+      color: #8a718f;
+      font-size: 14px;
+    }
+
+    .section {
+      margin-top: 28px;
+      background: rgba(255, 255, 255, 0.86);
+      border-radius: 28px;
+      padding: 24px;
+      box-shadow: 0 10px 24px rgba(126, 88, 150, 0.12);
+    }
+
+    .section h2 {
+      margin-top: 0;
+      color: #b05f9d;
+      border-bottom: 2px dashed #e3b7d8;
+      padding-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .item {
+      background: #fff7fb;
+      border-radius: 20px;
+      padding: 16px;
+      border: 1px solid #f1d2e8;
+    }
+
+    .item-name {
+      font-weight: bold;
+      color: #6b3e75;
+      font-size: 17px;
+    }
+
+    .item-desc {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #7b6b7f;
+      margin-top: 6px;
+    }
+
+    .price {
+      margin-top: 8px;
+      color: #b05f9d;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      color: #8a718f;
+      font-size: 13px;
+      margin: 28px 0 8px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 28px;
+      }
+
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero, .section {
+        border-radius: 24px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>莫古莫古咖啡廳</h1>
-  <p>歡迎來到莫古莫古咖啡廳點餐系統 kupo！</p>
-  <button>開始點餐</button>
+  <main class="page">
+
+    <section class="hero">
+      <div class="badge">Mogu Mogu Cafe</div>
+      <h1>莫古莫古咖啡廳</h1>
+      <div class="subtitle">
+        歡迎來到冒險者旅途中的溫柔休息站 kupo！<br>
+        這裡準備了甜點、飲品與暖心餐點，願你在短暫停留中補滿一點魔法。
+      </div>
+
+      <a class="button" href="#menu">看看今日菜單</a>
+
+      <div class="notice">
+        點餐表單製作中，下一步會加入「可以送出訂單」的功能。
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <h2>飲品</h2>
+      <div class="menu-grid">
+        <div class="item">
+          <div class="item-name">莫古葡萄汁</div>
+          <div class="item-desc">酸甜清爽的紫色果香，像旅途中收到的一封小小祝福。</div>
+          <div class="price">90 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古鮮奶油咖啡</div>
+          <div class="item-desc">柔軟奶香與咖啡香交疊，適合慢慢聊天的午後。</div>
+          <div class="price">110 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古熱巧克力</div>
+          <div class="item-desc">溫暖濃郁的可可香，像披上一件蓬鬆小毯子。</div>
+          <div class="price">100 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">伊修加爾德奶茶</div>
+          <div class="item-desc">帶著雪國氣息的溫柔奶茶，適合安靜地坐一會兒。</div>
+          <div class="price">120 gil</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>甜點</h2>
+      <div class="menu-grid">
+        <div class="item">
+          <div class="item-name">莫古蜜蘋芙語</div>
+          <div class="item-desc">蘋果香與酥皮交織，像莫古悄悄說出的甜甜祝福。</div>
+          <div class="price">120 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古焦糖星燄布蕾</div>
+          <div class="item-desc">焦糖脆殼下藏著柔滑甜心，像星火一樣閃閃發亮。</div>
+          <div class="price">130 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古甜夢無花果酪</div>
+          <div class="item-desc">無花果與奶酪的溫柔組合，送給想放鬆的冒險者。</div>
+          <div class="price">140 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古王冠蛋糕</div>
+          <div class="item-desc">像小小王冠一樣可愛，適合慶祝今天的特別時刻。</div>
+          <div class="price">150 gil</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>湯品與套餐</h2>
+      <div class="menu-grid">
+        <div class="item">
+          <div class="item-name">莫古起司洋蔥湯</div>
+          <div class="item-desc">香濃起司與洋蔥的溫暖組合，適合寒冷夜晚。</div>
+          <div class="price">100 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">莫古經典組合餐</div>
+          <div class="item-desc">主餐、飲品與甜點一次滿足，第一次來店最推薦。</div>
+          <div class="price">320 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">甜夢下午茶組</div>
+          <div class="item-desc">適合聊天、拍照與慢慢享用的療癒甜點組合。</div>
+          <div class="price">260 gil</div>
+        </div>
+
+        <div class="item">
+          <div class="item-name">冒險者暖心套餐</div>
+          <div class="item-desc">為旅途疲憊的冒險者準備，吃完再出發吧 kupo！</div>
+          <div class="price">380 gil</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      莫古莫古咖啡廳｜輕 RP 點餐頁面<br>
+      願今日的餐點，為你的旅途補上一點溫柔的魔法。
+    </div>
+
+  </main>
 </body>
 </html>
